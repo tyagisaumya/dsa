@@ -15,9 +15,9 @@ public:
             }
             if(sum<0) sum=0;
         }
-        for(int i=ansstart;i<=ansend;i++){
-        cout<<nums[i]<<" "<<endl;
-        }
+        /*for(int i=ansstart;i<=ansend;i++){
+        cout<<nums[i]<<" ";
+        }*/
         return maxi;
     }
 };
